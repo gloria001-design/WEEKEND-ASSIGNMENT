@@ -1,0 +1,72 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  height: 100vh;
+  min-height: max-content;
+  background-color: aqua;
+}
+header {
+  position: sticky;
+  top: 0;
+  background: darkslateblue;
+  cursor: pointer;
+}
+.HOLDER {
+  width: 100%;
+  height: 10vh;
+  background-color: darkslateblue;
+  /* display: flex; */
+  /* gap: 20px;
+  flex-direction: column; */
+  cursor: pointer;
+}
+.BANNER {
+  width: 100%;
+  height: 5vh;
+  /* background-color: grey; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.HEADER {
+  width: 100%;
+  height: 5vh;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  /* justify-items: center; */
+  ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+  }
+  button {
+    background-color: blue;
+  }
+}
+.HERO_SECTION {
+  width: 100%;
+  height: 100vh;
+  /* min-height: max-content; */
+  background-color: #8293a3;
+  background-image: url("https://i.postimg.cc/281T3tHK/download-(6).jpg");
+  background-image: url("https://i.postimg.cc/281T3tHK/download-(6).jpg");
+  background-repeat: repeat-x;
+  overflow: hidden;
+  object-fit: contain;
+}
+.holder {
+  width: 100%;
+  height: 70vh;
+  background-color: red;
+}
+.ABOUT-US {
+  width: 500px;
+  height: 400px;
+  background-color: #8293a3;
+}
